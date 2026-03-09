@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Future Technology</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#000;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:black;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-size:16px;
+}
+
+nav a:hover{
+color:#00bfff;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:url("https://images.unsplash.com/photo-1451187580459-43490279c0fa") center/cover;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero p{
+font-size:20px;
+max-width:600px;
+}
+
+.section{
+padding:80px 10%;
+text-align:center;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#111;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+text-decoration:none;
+color:white;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.video{
+text-align:center;
+padding:80px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#111;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<h2>FutureTech</h2>
+
+<nav>
+<a href="#">Головна</a>
+<a href="#tech">Технології</a>
+<a href="#video">Відео</a>
+<a href="#about">Про нас</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Технології Майбутнього</h1>
+
+<p>Досліджуй світ інновацій: штучний інтелект, космос, роботи та нові технології.</p>
+
+</section>
+
+<section class="section" id="tech">
+
+<h1>Нові технології</h1>
+
+<div class="cards">
+
+<a href="ai.html" class="card">
+
+<img src="https://images.unsplash.com/photo-1677442135136-760c813028c0">
+
+<h3>Штучний інтелект</h3>
+
+<p>AI вже змінює світ: автоматизація, аналіз даних та розумні системи.</p>
+
+</a>
+
+<a href="space.html" class="card">
+
+<img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa">
+
+<h3>Космічні технології</h3>
+
+<p>Людство активно досліджує космос та планує польоти на Марс.</p>
+
+</a>
+
+<a href="energy.html" class="card">
+
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+
+<h3>Зелена енергія</h3>
+
+<p>Сонячна та вітрова енергія допомагають зберегти планету.</p>
+
+</a>
+
+</div>
+
+</section>
+
+<section class="video" id="video">
+
+<h1>Відео про технології</h1>
+
+<br>
+
+<iframe width="800" height="450"
+src="https://www.youtube.com/embed/2ePf9rue1Ao"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+</section>
+
+<section class="section" id="about">
+
+<h1>Про сайт</h1>
+
+<p>
+
+Цей сайт демонструє можливості сучасних технологій.
+Тут можна дізнатися про штучний інтелект, космічні дослідження
+та нові джерела енергії, які змінюють світ.
+
+</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 FutureTech</p>
+
+</footer>
+
+</body>
+</html>
